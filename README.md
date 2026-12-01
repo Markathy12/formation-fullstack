@@ -1,18 +1,18 @@
 # Fullstack
-## A propos
+## À propos
 Etudiant en IDA,
-passioné par le développement et les nouvelles technologies, je veux atteindre l'excellence dans le domaine du dev.
+passionné par le développement et les nouvelles technologies, je veux atteindre l'excellence dans le domaine du dev.
 ## Objectif
-Maitriser le dev et devenir fullstack
+Maîtriser le dev et devenir fullstack
 ## stack
-- HTML,
-- CSS,
-- Algorithme,
-- TypeScript,
-- React,
-- Node.js,
-- PostgreSQL,
-- React Native,
+- HTML
+- CSS
+- Javascript
+- TypeScript
+- React
+- Node.js
+- PostgreSQL
+- React Native
 ## Progression
 0. Environnement, terminal, Git ✅
 1. HTML et CSS
