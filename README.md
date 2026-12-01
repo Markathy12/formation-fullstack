@@ -24,3 +24,7 @@ Maîtriser le dev et devenir fullstack
 7. Mobile
 8. Bureau
 9. Projet final
+## Mes environnements
+- Fedora linux : machine principale de développement.
+- Windows 11 : machine secondaire de développement.
+- MacOs Tahoe : machine de développement secondaire.
