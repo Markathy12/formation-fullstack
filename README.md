@@ -4,15 +4,16 @@ Etudiant en IDA,
 passionné par le développement et les nouvelles technologies, je veux atteindre l'excellence dans le domaine du dev.
 ## Objectif
 Maîtriser le dev et devenir fullstack
-## stack
+## Stack
 - HTML
 - CSS
-- Javascript
+- JavaScript
 - TypeScript
 - React
 - Node.js
 - PostgreSQL
 - React Native
+- Tauri
 ## Progression
 0. Environnement, terminal, Git ✅
 1. HTML et CSS
@@ -25,6 +26,6 @@ Maîtriser le dev et devenir fullstack
 8. Bureau
 9. Projet final
 ## Mes environnements
-- Fedora linux : machine principale de développement.
+- Fedora Linux : machine principale de développement.
 - Windows 11 : machine secondaire de développement.
-- MacOs Tahoe : machine de développement secondaire.
+- macOs Tahoe : machine de développement secondaire.
