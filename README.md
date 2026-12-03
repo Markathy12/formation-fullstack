@@ -1,6 +1,6 @@
 # Fullstack
 ## À propos
-Etudiant en IDA,
+Étudiant en IDA,
 passionné par le développement et les nouvelles technologies, je veux atteindre l'excellence dans le domaine du dev.
 ## Objectif
 Maîtriser le dev et devenir fullstack
@@ -28,4 +28,4 @@ Maîtriser le dev et devenir fullstack
 ## Mes environnements
 - Fedora Linux : machine principale de développement.
 - Windows 11 : machine secondaire de développement.
-- macOs Tahoe : machine de développement secondaire.
+- macOS Tahoe : machine de développement secondaire.
