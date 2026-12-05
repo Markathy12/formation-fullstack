@@ -1,0 +1,22 @@
+body {
+    font-family:arial;
+}
+
+h1 {
+    color:navy;
+    text-align: center;
+}
+
+h2 {
+    color:purple;
+}
+
+a {
+    color:green;
+    text-decoration:none;
+    
+}
+
+a:visited {
+    color:green;
+}
