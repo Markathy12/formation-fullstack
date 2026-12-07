@@ -1,9 +1,10 @@
 body {
-    font-family:arial;
+    font-family:arial, sans-serif;
+    background-color: beige;
 }
 
 h1 {
-    color:navy;
+    color: navy;
     text-align: center;
 }
 
