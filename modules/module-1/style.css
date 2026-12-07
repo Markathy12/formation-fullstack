@@ -39,3 +39,20 @@ header {
     background-color: lightblue;
     padding: 10px;
 }
+
+.important {
+    color: red;
+    font-style: bold;
+}
+
+.intro {
+    font-style: italic;
+    text-align: center;
+    color:gray
+}
+
+.encadre {
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+}
