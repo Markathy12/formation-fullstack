@@ -56,3 +56,15 @@ header {
     padding: 5px;
     border-radius: 5px;
 }
+
+nav {
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
