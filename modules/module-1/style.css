@@ -42,13 +42,13 @@ header {
 
 .important {
     color: red;
-    font-style: bold;
+    font-weight: bold;
 }
 
 .intro {
     font-style: italic;
     text-align: center;
-    color:gray
+    color:gray;
 }
 
 .encadre {
