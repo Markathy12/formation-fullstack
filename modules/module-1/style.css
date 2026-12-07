@@ -21,3 +21,21 @@ a {
 a:visited {
     color:green;
 }
+
+section {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+main {
+    width: 700px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: lightblue;
+    padding: 10px;
+}
