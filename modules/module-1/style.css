@@ -7,13 +7,13 @@ h1 {
     color: navy;
     text-align: center;
     font-size: 2rem;
-    font-family: 'Lobster', sans-serif;
+    font-family: 'Lobster', cursive;
 }
 
 h2 {
     color:purple;
     font-size: 1.5rem;
-    font-family: 'Lobster', sans-serif;
+    font-family: 'Lobster', cursive;
 }
 
 a {
@@ -76,6 +76,6 @@ nav {
     flex-direction: column;
   }
   h1 {
-    font-size: 1.5em;
+    font-size: 0.25rem;
   }
 }
