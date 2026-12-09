@@ -89,11 +89,17 @@ nav a:hover {
     background-color: red;
 }
 
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 @media (max-width: 600px) {
   main {
     flex-direction: column;
   }
   h1 {
-    font-size: 0.25rem;
+    font-size: 1.5rem;
   }
 }
