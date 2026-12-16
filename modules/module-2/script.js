@@ -1,6 +1,8 @@
 const prenom = "Marko";
 const ville = "Abidjan";
 let nombreHeureFormation = 60;
+
+console.log(`Bonjour je m'appelle ${prenom}, je vis à ${ville} et je suis en train de suivre une formation de ${nombreHeureFormation} heures.`);
 nombreHeureFormation = nombreHeureFormation + 2;
 
-console.log(`Bonjour je m'appelle ${prenom}, je vis à ${ville} et je suis en train de suivre une formation de ${NombreHeureFormation} heures.`);
+console.log(`Bonjour je m'appelle ${prenom}, je vis à ${ville} et je suis en train de suivre une formation de ${nombreHeureFormation} heures.`);
