@@ -20,3 +20,18 @@ while (distanceWhile < 2800) {
 }
 
 console.log(`${tours} tours pour ${distanceWhile} mètres`);
+
+
+const equipes = ["U9", "U13", "U16", "U19"];
+
+for (const equipe of equipes) {
+    console.log(`Entraînement de l'équipe ${equipe}`);
+}
+
+const taches = ["Apprendre", "Travailler","Manger"];
+taches.push('Dormir');
+for (const tache of taches) {
+    console.log(`A faire : ${tache}`);
+}
+
+console.log(`Tu as ${taches.length} taches`);
